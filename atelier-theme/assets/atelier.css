@@ -1,0 +1,19 @@
+:root {
+  --at-bg: #d7cfc3;
+  --at-text: #2B2B2B;
+  --at-accent: #B5651D;
+  --at-gold: #C9A96E;
+  --at-font-heading: 'Cormorant Garamond', Georgia, serif;
+  --at-font-body: 'Inter', Arial, sans-serif;
+}
+
+body {
+  background: var(--at-bg);
+  color: var(--at-text);
+  font-family: var(--at-font-body);
+}
+
+h1, h2, h3, .h0, .h1, .h2 {
+  font-family: var(--at-font-heading);
+  letter-spacing: 0.02em;
+}
